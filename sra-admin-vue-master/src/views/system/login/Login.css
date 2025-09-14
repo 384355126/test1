@@ -1,0 +1,241 @@
+/* 整体登录容器样式 */
+.a-login {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #8ee2f5, #20a3c4);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    animation: gradient 15s ease infinite;
+    background-size: 200% 200%;
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 渐变动画 */
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* 登录内部容器样式 */
+.a-login-inner {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 60px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.8s ease-out;
+    background-image: url('https://tse1-mm.cn.bing.net/th/id/OIP-C.KknZ82d9g6mi2ISfFEK7IgHaEK?w=326&h=183&c=7&r=0&o=5&dpr=1.5&pid=1.7');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    gap: 30px;
+}
+
+/* 淡入动画 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 鼠标悬停效果 */
+.a-login-inner:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* 左侧图片容器样式 */
+.a-login-left {
+    flex: 1;
+    margin-right: 30px;
+    animation: slideInLeft 0.8s ease-out;
+}
+
+/* 从左向右滑入动画 */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 右侧登录表单容器样式 */
+.a-login-right {
+    width: 380px;
+    animation: slideInRight 0.8s ease-out;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* 从右向左滑入动画 */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 标题样式 */
+.a-login-right h2 {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* 按钮样式 */
+.el-button {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* 主要按钮样式 */
+.el-button[type="primary"] {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+}
+
+/* 主要按钮悬停效果 */
+.el-button[type="primary"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 默认按钮样式 */
+.el-button[type="default"] {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+/* 默认按钮悬停效果 */
+.el-button[type="default"]:hover {
+    background-color: #e2e6ea;
+    border-color: #dae0e5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 输入框样式 */
+.el-input {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    height: 48px;
+}
+
+/* 输入框聚焦效果 */
+.el-input:focus-within {
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+/* 复选框样式 */
+.el-checkbox {
+    margin-right: 15px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* 选中复选框标签样式 */
+.el-checkbox__input.is-checked +.el-checkbox__label {
+    color: #007BFF;
+}
+
+/* 链接样式 */
+.el-link {
+    color: #007BFF;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* 链接悬停效果 */
+.el-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* 响应式设计 - 大尺寸屏幕 */
+@media screen and (max-width: 1439px) {
+   .a-login-inner {
+        border-radius: 20px;
+    }
+}
+
+/* 响应式设计 - 中等尺寸屏幕 */
+@media screen and (max-width: 1023px) {
+   .a-login-inner {
+        background: none;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        justify-content: center;
+    }
+   .a-login-left {
+        display: none;
+    }
+   .a-login-right {
+        width: 380px;
+    }
+}
+
+/* 响应式设计 - 小尺寸屏幕 */
+@media screen and (max-width: 767px) {
+   .a-login-right {
+        width: 90%;
+    }
+}
+
+/* 重置表单样式 */
+.reset-form {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.reset-form.a-login-inner {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transform: translateY(0) scale(1);
+}
+
+.reset-form.a-login {
+    background-position: 0% 50%;
+}    
