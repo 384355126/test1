@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="smart-doc">
+    <title>Error Code</title>
+    <link rel="stylesheet" href="font.css">
+    <link rel="stylesheet" href="AllInOne.css?v=1742452796360"/>
+    
+    <style>.literalblock pre, .listingblock pre:not(.highlight), .listingblock pre[class="highlight"], .listingblock pre[class^="highlight "], .listingblock pre.CodeRay, .listingblock pre.prettyprint {
+        background: #f7f7f8
+    }
+
+    .hljs {
+        padding: 0em
+    }</style>
+    <script src="highlight.min.js"></script>
+    <script src="jquery.min.js"></script>
+</head>
+<body class="book toc2 toc-left">
+<div id="header"><h1>SRA-ADMIN</h1>
+    <div id="toc" class="toc2">
+        <div id="book-search-input"><input id="search" type="text" placeholder="Type to search"></div>
+        <div id="toctitle"><span>API Reference</span></div>
+        <ul id="accordion" class="sectlevel1">
+            <li><a class="dd" href="api.html#header">1.&nbsp;系统角色管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="api.html#_1_1_新增角色">1.1.&nbsp;新增角色</a>
+                    </li>
+
+                    <li><a
+                            href="api.html#_1_2_更新角色信息">1.2.&nbsp;更新角色信息</a>
+                    </li>
+
+                    <li><a
+                            href="api.html#_1_3_删除角色">1.3.&nbsp;删除角色</a>
+                    </li>
+
+                    <li><a
+                            href="api.html#_1_4_批量删除角色">1.4.&nbsp;批量删除角色</a>
+                    </li>
+
+                    <li><a
+                            href="api.html#_1_5_给角色赋予权限">1.5.&nbsp;给角色赋予权限</a>
+                    </li>
+
+                    <li><a
+                            href="api.html#_1_6_分页查询角色">1.6.&nbsp;分页查询角色</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysLogController.html#header">2.&nbsp;系统用户访问日志接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysLogController.html#_2_1_列表分页查询">2.1.&nbsp;列表分页查询</a>
+                    </li>
+
+                    <li><a
+                            href="SysLogController.html#_2_2_批量删除">2.2.&nbsp;批量删除</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysFileController.html#header">3.&nbsp;系统文件管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysFileController.html#_3_1_系统文件上传">3.1.&nbsp;系统文件上传</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_2_系统文件下载">3.2.&nbsp;系统文件下载</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_3_系统文件批量删除">3.3.&nbsp;系统文件批量删除</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_4_系统文件信息更新">3.4.&nbsp;系统文件信息更新</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_5_系统文件分页列表">3.5.&nbsp;系统文件分页列表</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_6_系统回收站文件分页列表">3.6.&nbsp;系统回收站文件分页列表</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_7_系统回收站文件批量删除">3.7.&nbsp;系统回收站文件批量删除</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_8_系统回收站文件批量恢复">3.8.&nbsp;系统回收站文件批量恢复</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_9_系统用户头像上传">3.9.&nbsp;系统用户头像上传</a>
+                    </li>
+
+                    <li><a
+                            href="SysFileController.html#_3_10_系统用户头像文件获取">3.10.&nbsp;系统用户头像文件获取</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysDictionaryController.html#header">4.&nbsp;系统字典管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysDictionaryController.html#_4_1_新增字典">4.1.&nbsp;新增字典</a>
+                    </li>
+
+                    <li><a
+                            href="SysDictionaryController.html#_4_2_批量删除">4.2.&nbsp;批量删除</a>
+                    </li>
+
+                    <li><a
+                            href="SysDictionaryController.html#_4_3_更新字典信息">4.3.&nbsp;更新字典信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysDictionaryController.html#_4_4_获取字典树形列表">4.4.&nbsp;获取字典树形列表</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysThemeController.html#header">5.&nbsp;系统主题接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysThemeController.html#_5_1_更新用户主题信息">5.1.&nbsp;更新用户主题信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysThemeController.html#_5_2_获取用户主题信息">5.2.&nbsp;获取用户主题信息</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysMenuController.html#header">6.&nbsp;系统菜单或权限管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysMenuController.html#_6_1_新增菜单或权限">6.1.&nbsp;新增菜单或权限</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_2_批量删除菜单或权限">6.2.&nbsp;批量删除菜单或权限</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_3_更新菜单或权限信息">6.3.&nbsp;更新菜单或权限信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_4_分页查询菜单或权限">6.4.&nbsp;分页查询菜单或权限</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_5_查询菜单或权限树形数据">6.5.&nbsp;查询菜单或权限树形数据</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_6_通关角色获取菜单或权限">6.6.&nbsp;通关角色获取菜单或权限</a>
+                    </li>
+
+                    <li><a
+                            href="SysMenuController.html#_6_7_通关角色获取请所有菜单">6.7.&nbsp;通关角色获取请所有菜单</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysUserController.html#header">7.&nbsp;系统用户管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysUserController.html#_7_1_新增用户">7.1.&nbsp;新增用户</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_2_更新用户信息">7.2.&nbsp;更新用户信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_3_删除用户">7.3.&nbsp;删除用户</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_4_批量删除用户">7.4.&nbsp;批量删除用户</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_5_分页查询用户">7.5.&nbsp;分页查询用户</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_6_获取用户详细">7.6.&nbsp;获取用户详细</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_7_更新登录用户信息">7.7.&nbsp;更新登录用户信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysUserController.html#_7_8_修稿用户密码">7.8.&nbsp;修稿用户密码</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysDashboardController.html#header">8.&nbsp;系统仪表盘接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysDashboardController.html#_8_1_测试服务是否运行成功">8.1.&nbsp;测试服务是否运行成功</a>
+                    </li>
+
+                    <li><a
+                            href="SysDashboardController.html#_8_2_获取系统数据概览">8.2.&nbsp;获取系统数据概览</a>
+                    </li>
+
+                    <li><a
+                            href="SysDashboardController.html#_8_3_获取服务器运行信息">8.3.&nbsp;获取服务器运行信息</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysLoginController.html#header">9.&nbsp;系统登录相关接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysLoginController.html#_9_1_后台系统用户登录">9.1.&nbsp;后台系统用户登录</a>
+                    </li>
+
+                    <li><a
+                            href="SysLoginController.html#_9_2_后台系统用户退出登录">9.2.&nbsp;后台系统用户退出登录</a>
+                    </li>
+
+                    <li><a
+                            href="SysLoginController.html#_9_3_获取用户登录信息">9.3.&nbsp;获取用户登录信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysLoginController.html#_9_4_获取后台登录验证码">9.4.&nbsp;获取后台登录验证码</a>
+                    </li>
+                </ul>
+            </li>
+            <li><a class="dd" href="SysVersionController.html#header">10.&nbsp;系统版本管理接口</a>
+                <ul class="sectlevel2" style="display: none">
+                    <li><a
+                            href="SysVersionController.html#_10_1_新增版本信息">10.1.&nbsp;新增版本信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysVersionController.html#_10_2_批量删除版本">10.2.&nbsp;批量删除版本</a>
+                    </li>
+
+                    <li><a
+                            href="SysVersionController.html#_10_3_更新版本信息">10.3.&nbsp;更新版本信息</a>
+                    </li>
+
+                    <li><a
+                            href="SysVersionController.html#_10_4_分页查询版本信息">10.4.&nbsp;分页查询版本信息</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>
+<div id="content">    <footer class="page-footer"><span class="copyright">Generated by smart-doc at 2025-03-20 14:39:56</span><span
+            class="footer-modification">Suggestions,contact,support and error reporting on<a
+            href="https://gitee.com/smart-doc-team/smart-doc" target="_blank">&nbsp;Gitee</a>&nbsp;or<a
+            href="https://github.com/smart-doc-group/smart-doc.git" target="_blank">&nbsp;Github</a></span></footer>
+</div>
+<script src="search.js?v=1742452796360"></script>
+<script>
+    $(function () {
+        const Accordion = function (el, multiple) {
+            this.el = el || {};
+            this.multiple = multiple || false;
+            const links = this.el.find('.dd');
+            links.on('click', {el: this.el, multiple: this.multiple}, this.dropdown);
+        };
+        Accordion.prototype.dropdown = function (e) {
+            const $el = e.data.el;
+            const $this = $(this), $next = $this.next();
+            $next.slideToggle();
+            $this.parent().toggleClass('open');
+            if (!e.data.multiple) {
+                $el.find('.submenu').not($next).slideUp("20").parent().removeClass('open');
+            }
+        };
+        new Accordion($('#accordion'), false);
+        hljs.highlightAll()
+    });
+</script>
+</body>
+</html>
