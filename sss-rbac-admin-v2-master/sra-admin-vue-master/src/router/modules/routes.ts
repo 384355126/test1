@@ -1,0 +1,74 @@
+
+import component from "element-plus/es/components/tree-select/src/tree-select-option.mjs";
+import path from "path";
+import { title } from "process";
+
+const AdminLayout = () => import("@/layout/AdminLayout.vue");
+const Home = () => import("@/views/system/dashboard/Home.vue");
+const UserView = () => import("@/views/system/manager/system/user/UserView.vue");
+const MenuView = () => import("@/views/system/manager/system/menu/MenuView.vue");
+
+
+const GradeView = () => import("@/views/system/manager/system/grade/GradeView.vue");
+
+const GraphView = () => import("@/views/system/manager/system/graph/GraphView.vue");
+const XueshenView = () => import("@/views/system/manager/system/role/XueshenView.vue");
+
+const JiaoshiView = () => import("@/views/system/manager/system/role/JiaoshiView.vue");
+const GuanliyuanView = () => import("@/views/system/manager/system/role/GuanliyuanView.vue")
+const DictionaryView = () => import("@/views/system/manager/system/dictionary/DictionaryView.vue");
+const PermissionView = () => import("@/views/system/manager/system/menu/PermissionView.vue");
+const RoleView = () => import("@/views/system/manager/system/role/RoleView.vue");
+const Dashboard = () => import("@/views/system/dashboard/Dashboard.vue");
+const NotFound = () => import("@/views/error/NotFound.vue");
+const UserCenterView = () => import("@/views/system/personal/UserCenterView.vue");
+const OperationLogView = () => import("@/views/system/manager/system/log/SysLogView.vue");
+const VersionView = () => import("@/views/system/manager/system/version/VersionView.vue");
+const SysFileView = () => import("@/views/system/manager/system/file/SysFileView.vue");
+const SysRecycleView = () => import("@/views/system/manager/system/file/SysRecycleView.vue");
+const Login = () => import("@/views/system/login/Login.vue");
+
+
+export const routes = [
+    {
+        path: "/login",
+        name: "Login",
+        meta: {title: 'Welcome to SraAdmin'},
+        component: Login
+    },
+    {
+        path: '/admin',
+        name: 'Admin',
+        meta: {title: '后台管理'},
+        component: AdminLayout,
+        redirect: {name: 'Home'},
+        children: [
+            // 其它模块
+            {path: 'home', meta: {title: '首页'}, name: 'Home', component: Home},//1.复制粘贴，2.名字要唯一，3.拷贝根据字段进行变更。
+            {path: 'dashboard', meta: {title: '仪表盘'}, name: 'Dashboard', component: Dashboard},
+            // 系统模块
+            {path: 'sys-user-manager', meta: {title: '用户管理'}, name: 'UserView', component: UserView},
+            {path: 'sys-menu-manager', meta: {title: '菜单管理'}, name: 'MenuView', component: MenuView},
+            {path: 'sys-permission-manager', meta: {title: '权限管理'}, name: 'PermissionView', component: PermissionView},
+            {path: 'sys-role-manager', meta: {title: '角色管理'}, name: 'RoleView', component: RoleView},
+            {path: 'sys-dictionary-manager', meta: {title: '字典管理'}, name: 'DictionaryView', component: DictionaryView},
+            {path: 'sys-log-manager', meta: {title: '日志管理'}, name: 'OperationLogView', component: OperationLogView},
+            {path: 'sys-user-center', meta: {title: '用户中心'}, name: 'UserCenterView', component: UserCenterView},
+            {path: 'sys-version-manager', meta: {title: '版本管理'}, name: 'VersionView', component: VersionView},
+            {path: 'sys-file-manager', meta: {title: '文件管理'}, name: 'SysFileView', component: SysFileView},
+            {path: 'sys-recycle-manager', meta: {title: '文件回收站'}, name: 'RecycleBinView', component: SysRecycleView},
+            {path: 'sys-grade-manager',meta: { title: '成绩管理' }, name : 'Gradeview' , component: GradeView},
+            {path: 'sys-graph-manager',meta: { title: '成绩统计分析' }, name : 'Graphview' , component: GraphView},
+            {path: 'sys-xueshen-manager',meta: { title: '学生管理'},name : 'XueshenView', component: XueshenView},
+            {path: 'sys-jiaoshi-manager',meta: { title: '教师管理'},name : 'JiaoshiView', component: JiaoshiView},
+            {path: 'sys-guanliyuan-manager',meta: { title: '管理员'},name : 'GuanliyuanView', component: GuanliyuanView},
+
+        ]
+    },
+    {
+        path: '/:pathMatch(.*)',
+        name: 'error',
+        component: NotFound,
+        meta: {title: '404'},
+    }
+];
